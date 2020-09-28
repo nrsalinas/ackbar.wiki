@@ -1,7 +1,3 @@
-****************************
-About Key Biodiversity Areas
-****************************
-
 KBAs are geographic regions deemed as important to preserve global biodiversity. They may or may not be targets of formal conservation actions, such as being part of protected areas initiatives backed by governments or NGOs. However, KBAs have been used to prioritize conservation efforts among environmental stakeholders.
 
 KBAs aims to integrate several other initiatives that have similar goals, such as Important Bird Areas (IBA), Important Plant Areas (IPA), Important Fungus Areas, and Alliance for Zero Extinction sites (AZE), among others.
