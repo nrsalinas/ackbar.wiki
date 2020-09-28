@@ -5,34 +5,74 @@ Ackbar Documentation
 Welcome to the official documentation of Ackbar - Analysis and Corroboration of Key Biodiversity AReas.
 
 
-************
-Installation
-************
-
-Ackbar requires a Python 3.8 interpreter.
-A C++ compiler (or cython) will be also required if you want to build the extension library from source.
-However, if the user will run the program on Mac or Windows, it is recommended to install the precompiled distribution using pip::
-
-	pip install ackbar
-
-Geospatial dependencies: `fiona <https://pypi.org/project/Fiona/>`_, `shapely <https://pypi.org/project/Shapely/>`_, `PyProj <https://pypi.org/project/pyproj/>`_. There are some issues regarding the compatibility of these libraries. To avoid most of them, it is recommended to install them through Anaconda::
-
-	conda install fiona shapely pyproj
-
-
 ****************************
 About Key Biodiversity Areas
 ****************************
 
-KBAs are geographic regions deemed as important to preserve global biodiversity. They may or may not targets of formal conservation actions, such as being part of protected areas initiatives backed by governments or NGOs. However, KBAs have been used to prioritize conservation efforts among environmental stakeholders.
+KBAs are geographic regions deemed as important to preserve global biodiversity. They may or may not be targets of formal conservation actions, such as being part of protected areas initiatives backed by governments or NGOs. However, KBAs have been used to prioritize conservation efforts among environmental stakeholders.
 
-KBAs have absorbed several other initiatives that also have similar goals, such as Important Bird Areas (IBA), Important Plant Areas (IPA), Important Fungus Areas, and Alliance for Zero Extinction sites, among others.
+KBAs aims to integrate several other initiatives that have similar goals, such as Important Bird Areas (IBA), Important Plant Areas (IPA), Important Fungus Areas, and Alliance for Zero Extinction sites (AZE), among others.
 
-Thorough documentation regarding the KBAs—purpose, criteria application and more—is publicly available at the `World Database of Key Biodiversity Areas <http://www.keybiodiversityareas.org/home>`_; it will not repeated here.
+The delimitation of a KBA is mediated by the application of a set of criteria:
 
-There are 5 different kinds of criteria to delimit KBAs 
-Ackbar only applies criteria A (subcriterion 1), and B (subcriteria 1 and 2) on the data provided by the user.
+A. Threatened biodiversity.
+B. Geographically restricted biodiversity.
+C. Ecological integrity.
+D. Biological processes.
+E. High irreplaceability.
 
+Ackbar only applies criteria A and B on the data provided by the user.
+
+The reader can find a thorough documentation of KBAs—purpose, criteria application and more—at the `World Database of Key Biodiversity Areas <http://www.keybiodiversityareas.org/home>`_. Thus,details of this initiative will not be repeated here.
+
+
+How does Ackbar fit into this picture?
+======================================
+
+Colombia has produced constantly red list assessments of a variety of organisms during the last decade.
+Therefore, it would be ideal to integrate all of this new information into the Colombian KBA system, by either updating the already delimited KBAs (e.g., adding more trigger species or expanding the boundaries) or proposing brand new KBAs.
+This task, however, can be cumbersome: evaluating each criterion on each species is time-consuming, not to speak about 500 species at once!
+Thus, there is a need of an analytical tool that could automatize such a process, and Ackbar is a simple proposal to reach that goal.
+
+.. Most of the geographic distribution data that is available for Colombian endangered species are collection localities, not polygon-like data, such as distribution ranges and species distribution models.
+
+
+
+************
+Installation
+************
+
+Ackbar requires a Python >= 3.8 interpreter and several geospatial libraries: `fiona <https://pypi.org/project/Fiona/>`_, `shapely <https://pypi.org/project/Shapely/>`_, `PyProj <https://pypi.org/project/pyproj/>`_. There are some well known issues regarding the compatibility of these libraries; to avoid most of them it is recommended to install them through Anaconda::
+
+	conda install fiona shapely pyproj
+
+
+Then ``pip`` can then be used to install the program::
+
+	pip install ackbar
+
+
+*Note for Linux users.* Installation on Linux requires a C++ compiler (or Cython) to build the extension library from source.
+
+*********
+Execution
+*********
+
+The program can be executed by simply typing
+
+	``ackbar.py <config-file>``
+
+or
+	
+	``ackbar.py <option>``
+
+where ``config-file`` is a text file containing all the parameter values for the analysis, and ``option`` is one of:
+
+``-i``: Prints on the screen the list of taxonomic groups recommended by the IUCN for the application of criterion B.
+
+``-e``: Saves in the current directory an exemplary set of all input files required for execution; configuration, distribution, IUCN categories, taxonomic group assignment, and taxonomic group information.
+
+Configuration file specification is described in the section
 
 ******************************
 Files and directories required
