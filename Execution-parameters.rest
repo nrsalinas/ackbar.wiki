@@ -4,7 +4,7 @@ Analysis parameters and configuration file
 
 All parameters required for the execution of the analysis are set through a configuration file.
 Each line of this file should start with a parameter keyword, followed with a colon and its designated value.
-Comments can be included, provided they are preceded by a sharp (`#`).
+Comments can be included, provided they are preceded by a sharp (``#``).
 Possible keywords are the following:  
 
 1. **distribution_file**: Name of the .csv file containing the distribution data.
