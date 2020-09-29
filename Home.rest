@@ -57,7 +57,7 @@ Contact
 | Bogotá, Colombia
 
 .. image:: imagen_iavh.png
-	:scale: 50 %
+	:scale: 50%
 
 
 *******
