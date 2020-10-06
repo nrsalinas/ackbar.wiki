@@ -17,18 +17,3 @@ E. High irreplaceability: zones that are indispensable to achieve a specific con
 In order to propose a site as a new KBA, it is necessary to apply any of the criteria and verify that the corresponding threshold is met. 
 
 The reader can find a thorough documentation of KBAs—purpose, criteria application and more—at the `World Database of Key Biodiversity Areas <http://www.keybiodiversityareas.org/home>`_. Thus,details of this initiative will not be repeated here.
-
-
-How does Ackbar fit into this picture?
-======================================
-
-Several environmental institutions of Colombia have produced a significant number of red list assessments of a variety of organisms during the last decade.
-Therefore, it is ideal to integrate all of this new information into the Colombian KBA system, by either updating the already delimited KBAs (e.g., adding more trigger species or expanding the boundaries) or proposing brand new KBAs.
-This task, however, can be cumbersome: evaluating each criterion on each species is time-consuming, not to speak about 500 species at once!
-Thus, there is a need of an analytical tool that could automatize such a process―or part of it―, and Ackbar is a simple proposal to reach that goal.
-
-Ackbar only applies criteria A and B on species data; that is, subcriteria A1, B1, and B2.
-The user should provide at least two different kinds of information per species: UICN categories―including evaluation criteria―and geographic distributions, the latter presented as locality data-points.
-
-Ackbar was designed to work primarily on geographic distribution data that is stored as a collection of points. Most of the geographic distribution information of Colombian endangered species comes in the form of localities; instead of polygon-like data, such as distribution ranges and species distribution models.
-

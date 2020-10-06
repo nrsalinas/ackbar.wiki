@@ -9,7 +9,7 @@ Welcome to the official documentation of Ackbar - Analysis and Corroboration of 
 Installation
 ************
 
-Ackbar requires a Python >= 3.8 interpreter and several geospatial libraries: `fiona <https://pypi.org/project/Fiona/>`_, `shapely <https://pypi.org/project/Shapely/>`_, `PyProj <https://pypi.org/project/pyproj/>`_. There are some well known issues regarding the compatibility of these libraries; to avoid most of them it is recommended to install them through Anaconda::
+Ackbar requires a Python >= 3.8 interpreter and several geospatial libraries: `fiona <https://pypi.org/project/Fiona/>`_, `shapely <https://pypi.org/project/Shapely/>`_, and `PyProj <https://pypi.org/project/pyproj/>`_. There are some well known issues regarding the compatibility of these libraries; to avoid most of them it is recommended to install them through Anaconda::
 
 	conda install fiona shapely pyproj
 
@@ -21,9 +21,9 @@ Then ``pip`` can then be used to install the program::
 
 *Note for Linux users.* Installation on Linux requires a C++ compiler (or Cython) to build the extension library from source.
 
-*********
-Execution
-*********
+*****
+Usage
+*****
 
 The program can be executed by simply typing
 
@@ -33,11 +33,11 @@ or
 	
 	``ackbar.py <option>``
 
-where ``config-file`` is a text file containing all the parameter values for the analysis, and ``option`` is one of:
+where ``config-file`` is a text file containing all the parameter values needed for the analysis, and ``option`` is one of:
 
 ``-i``: Prints on the screen the list of taxonomic groups recommended by the IUCN for the application of criterion B.
 
-``-e``: Saves in the current directory an exemplary set of all input files required for execution; configuration, distribution, IUCN categories, taxonomic group assignment, and taxonomic group information.
+``-e``: Saves in the current directory a sample set of all input files required for execution; configuration, distribution, IUCN categories, taxonomic group assignment, and taxonomic group information.
 
 Configuration file specification is described in the page `Execution parameters <https://github.com/nrsalinas/ackbar/wiki/Execution-parameters>`_.
 
@@ -64,4 +64,4 @@ Contact
 Funding
 *******
 
-This project was funded by the Ministerio de Ciencias of Colombia and the Instituto Alexander von Humboldt through a postdoctoral fellowship awarded to N. R. Salinas.
+This project was funded by the Ministerio de Ciencia, Tecnología e Innovación of Colombia and the Instituto Alexander von Humboldt through a postdoctoral fellowship awarded to N. R. Salinas.
