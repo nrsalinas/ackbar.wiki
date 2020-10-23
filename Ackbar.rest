@@ -3,7 +3,7 @@ What does Ackbar do?
 ********************
 
 Ackbar aims to ease the process of KBA delimitation and update.
-Its goal is not to provide KBA boundaries that could be submitted directly to the KBA Secretariat, but to highlight areas that should be examined in more detail (e.g., check if it is administratively feasible to manage a preservation area on the output area or not, or if ecosystems in the area are preserved enough to grant the preservation of trigger species in the future).
+Its goal is not to provide KBA boundaries that could be submitted directly to the KBA Secretariat, but to highlight areas that should be examined detailed (e.g., check if it is administratively feasible to manage a preservation area on the candidate area or not, or if ecosystems are preserved enough to grant the persistence of the trigger species in the future).
 
 Ackbar was designed to work primarily on geographic distribution data that is stored as a collection of points. 
 Species distributions can be numerically expressed in a variety of formats, the most common are polygons or points, Ackbar only runs on the latter.
@@ -11,7 +11,7 @@ Species distributions can be numerically expressed in a variety of formats, the 
 There are five major criteria to delimit KBAs.
 Ackbar only applies criteria A and B on species data; that is, subcriteria A1, B1, and B2.
 The user should provide at least two different kinds of information per species: UICN categories―including evaluation criteria―and geographic distributions presented as locality data-points.
-A detail explanation of parameters can be found in the section XXX of this wiki, whereas the specification of all input files can be retrieved here.  
+The section `Execution parameters <https://github.com/nrsalinas/ackbar/wiki/Execution-parameters>`_ of this wiki contains a detail explanation of program parameters, whereas the specification of input data can be retrieved in the `Input files <https://github.com/nrsalinas/ackbar/wiki/Input-files>`_ page.  
 
 
 *********************************************************************************

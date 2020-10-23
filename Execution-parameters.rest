@@ -2,8 +2,9 @@
 Analysis parameters and configuration file
 ******************************************
 
-All parameters required for the execution of the analysis are set through a configuration file.
-Each line of this file should start with a parameter keyword, followed with a colon and its designated value.
+All parameters required for the execution of the analysis are set through a `configuration file <https://raw.githubusercontent.com/nrsalinas/ackbar/master/data/config.txt>`_.
+Each line of this file should start with a parameter keyword, followed with an equals sign and its designated value.
+Do not include equal character within parameter values.
 Comments can be included, provided they are preceded by a sharp (``#``).
 Possible keywords are the following:  
 
@@ -17,21 +18,21 @@ Possible keywords are the following:
 
 5. **kba_index**: Name of the field used to index KBAs in both shapefiles and trigger species file. 
 
-6. **focus_directory**: Path to a folder with shapefiles of areas to constraint the analysis; solutions (new KBA) will only be searched within its limits. With this option the user can reduce the memory burden of extremely detailed analyses (cell size is very small). Besides solution optimizing, no other parts of the method are restricted to this area, such the total population count and the occurrence aggregation routine. Optional.
+6. **focal_area_directory**: Path to a folder with shapefiles of areas to constraint the analysis; solutions (new KBA) will only be searched within its limits. With this option the user can reduce the memory burden of extremely detailed analyses (cell size is very small and study area too large). Besides solution optimizing, no other parts of the method are restricted to this area, such as the total population count and the occurrence aggregation routine. Optional.
 
 7. **outfile_root**: Text to be used as common root for output file names.
 
-8. **cell_size**: Extent (in WGS84 degrees) of grid cells. 
+8. **cell_size**: Extent (in EPSG:4326 degrees) of grid cells. 
 
-9. **offset_lat**: Latitudinal difference (in WGS84 degrees) between the northern margin of the grid and the northernmost record.
+9. **offset_lat**: Latitudinal difference (in EPSG:4326 degrees) between the northern margin of the grid and the northernmost record.
 
-10. **offset_lon**: Longitudinal difference (in WGS84 degrees) between the western margin of the grid and the westernmost record.
+10. **offset_lon**: Longitudinal difference (in EPSG:4326 degrees) between the western margin of the grid and the westernmost record.
 
-11. **eps**: Maximum Kulczynski distance allowed among observational grids. Applied exclusively during the clustering procedure. It is a real number in the range 0-1.
+11. **eps**: Maximum Kulczynski distance allowed among observational grids. Applied exclusively during the clustering procedure. It is a real number within the range 0-1.
 
 12. **iters**: Number of iterations of the heuristic search procedure.
 
-13. **max_kba**: Maximum number of KBA areas to be returned.
+13. **max_kba**: Maximum number of KBA areas to be returned after analysis execution.
     
 14. **ndn_weight**: Weighting factor to be applied to the congruency term of the optimality score. 
 
