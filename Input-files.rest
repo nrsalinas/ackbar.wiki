@@ -9,10 +9,10 @@ Failure to do so will produce spurious results.
 
 *An important note about csv files.*
 Information standards have been created to ease communication; therefore, it is strongly encourage to follow the format definition recommended for input files, otherwise it is not guaranteed the analysis will be executed as intended.
-Most of the input files are data tables conforming the `csv format <https://tools.ietf.org/html/rfc4180>`_.
-Under such a definition, columns are delimited by commas; use of other character as delimiter is a practice that does not conform to the standard. 
-The standard also allows the use of double-quotes to enclose complex text strings within a cell (v.g., a string that includes commas or line breaks).
-However, I strongly recommend you to avoid the use of commas within or line breaks as part of the text, sometimes it breaks the execution of the program, particularly when you are using multiple OS in your analytic pipeline.   
+Most of the input files are data tables following the `csv format <https://tools.ietf.org/html/rfc4180>`_.
+Under such definition, columns are delimited by commas; use of other character as delimiter is a practice that does not conform to the standard. 
+The standard also allows the usage of double-quotes to enclose complex text strings within a cell (v.g., a string that includes commas or line breaks).
+However, I strongly recommend you to avoid the use of commas or line breaks as part of a single cell text, this practice sometimes breaks the execution of the program, particularly when you are using multiple OS in your analytic pipeline.   
 
 
 Distribution file
