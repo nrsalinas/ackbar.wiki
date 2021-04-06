@@ -33,21 +33,21 @@ or
 	
 	``ackbar.py <option>``
 
-where ``config-file`` is a text file containing all the parameter values needed for the analysis, and ``option`` is one of:
+where ``config-file`` is a text file containing all the parameter values needed for the analysis, and ``option`` could be:
 
 ``-i``: Prints on the screen the list of taxonomic groups recommended by the IUCN for the application of criterion B.
 
-``-e``: Saves in the current directory a sample set of all input files required for execution; configuration, distribution, IUCN categories, taxonomic group assignment, and taxonomic group information.
-
 Configuration file specification is described in the page `Execution parameters <https://github.com/nrsalinas/ackbar/wiki/Execution-parameters>`_.
 
+Examples of input files can be accessed 
+and downloaded at the `Github repository of the project <https://github.com/nrsalinas/ackbar/tree/master/data>`_.
 
 *******
 Contact
 *******
 
 | Nelson R. Salinas
-| nsalinas@humboldt.org.co
+| nsalinas@humboldt.org.co 
 |
 | Carolina Castellanos
 | ccastellanos@humbolt.org.co
@@ -56,6 +56,7 @@ Contact
 | Programa de Ciencias Básicas de la Biodiversidad
 | Bogotá, Colombia
 |
+
 .. image:: imagen_iavh.png
 	:scale: 50%
 
